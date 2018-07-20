@@ -5,7 +5,7 @@
 
 **cTrader_GURU**
 * [GURU.ciao()](https://github.com/cTraderGURU/cTrader-GURU-Utility/wiki/GURU.ciao())
-* GURUs.Ciao()
+* [GURUs.Ciao()](https://github.com/cTraderGURU/cTrader-GURU-Utility/wiki/GURUs.Ciao())
 
 **cTrader_GURU.Web**
 * Browser.AddGetParamToUrl()
