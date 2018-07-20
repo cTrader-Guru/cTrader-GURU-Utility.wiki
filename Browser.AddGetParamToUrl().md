@@ -3,7 +3,7 @@ Aggiunge parametri GET ad un url, in uno scenario dove abbiamo necessità di pas
 
 <br>
 
-**cTrader_GURU.Web.AddGetParamToUrl** ( string url, string pname, string pvalue, bool enc = true )
+**cTrader_GURU.Web.Browser.AddGetParamToUrl** ( string url, string pname, string pvalue, bool enc = true )
 
 <br>
 
