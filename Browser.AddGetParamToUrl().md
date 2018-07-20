@@ -17,27 +17,31 @@ Aggiunge parametri GET ad un url, in uno scenario dove abbiamo necessità di pas
 <br>
 
 ```
-using System;  
-using cAlgo.API;  
+using System;
+using cAlgo.API;
 using cTrader_GURU.Web;
-  
-namespace cAlgo.Robots  
-{  
-    [Robot(TimeZone = TimeZones.UTC, AccessRights = AccessRights.None)]  
-    public class TestDLL : Robot  
-    {  
-      
-	    protected override void OnStart()  
-	    {  
-	      
-		    string homepage = Browser.AddGetParamToUrl( 'https://ctrader.guru/?id=1#reload', 'page', '3' );  
-	      
-	        // --> https://ctrader.guru/?page=3&id=1#reload
-	      
-	    }  
-      
-    }  
-  
+
+namespace cAlgo.Robots
+{
+    [Robot(TimeZone = TimeZones.UTC, AccessRights = AccessRights.None)]
+    public class TestDLL : Robot
+    {
+
+        protected override void OnStart()
+        {
+
+            string homepage = Browser.AddGetParamToUrl("https://ctrader.guru/?id=1#reload", "page", "3");
+
+            Print(homepage);
+
+            // --> https://ctrader.guru/?page=3&id=1#reload
+
+            Stop();
+
+        }
+
+    }
+
 }
 ```
 <br>
