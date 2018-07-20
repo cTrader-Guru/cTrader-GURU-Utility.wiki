@@ -17,7 +17,11 @@ namespace cAlgo.Robots
 	      
 		    GURU hello = new GURU();  
 		      
-		    Print(hello.ciao());	      
+		    Print(hello.ciao());	
+
+		    // --> Hello World !
+
+		    Stop();		      
 
 	    }        
 
