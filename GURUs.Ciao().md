@@ -17,7 +17,7 @@ namespace cAlgo.Robots
 	      
 		    Print(GURUs.Ciao());	
 
-		    // --> Hello World !
+		    // --> Hello Worlds !
 
 		    Stop();		      
 
