@@ -1,1 +1,1 @@
-[home](https://ctrader.guru) | [facebook](https://www.facebook.com/ctrader.guru/) | [twitter](https://twitter.com/cTraderGURU) | [email](mailto:support@ctrader.guru)
+[home](https://ctrader.guru) / [facebook](https://www.facebook.com/ctrader.guru/) / [twitter](https://twitter.com/cTraderGURU) / [email](mailto:support@ctrader.guru)
