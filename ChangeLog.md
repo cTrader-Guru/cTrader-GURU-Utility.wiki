@@ -1,0 +1,1 @@
+**1.0.0** _versione iniziale, lo start del progetto_
