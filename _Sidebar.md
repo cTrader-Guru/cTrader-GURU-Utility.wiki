@@ -8,7 +8,7 @@
 * [GURUs.Ciao()](https://github.com/cTraderGURU/cTrader-GURU-Utility/wiki/GURUs.Ciao())
 
 **cTrader_GURU.Web**
-* Browser.AddGetParamToUrl()
+* [Browser.AddGetParamToUrl()](https://github.com/cTraderGURU/cTrader-GURU-Utility/wiki/Browser.AddGetParamToUrl())
 * Browser.ParseTag()
 * Browser.GET()
 * Browser.POST()
