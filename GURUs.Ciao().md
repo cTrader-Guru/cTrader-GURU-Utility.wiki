@@ -15,7 +15,11 @@ namespace cAlgo.Robots
 	    protected override void OnStart()  
 	    {  
 	      
-		    Print(GURUs.Ciao());	      
+		    Print(GURUs.Ciao());	
+
+		    // --> Hello World !
+
+		    Stop();		      
 
 	    }        
 
