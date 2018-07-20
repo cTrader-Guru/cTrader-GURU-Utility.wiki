@@ -1,4 +1,4 @@
-### cTrader-GURU-Utility
+### cTrader-GURU.dll
 
 * [Home](https://github.com/cTraderGURU/cTrader-GURU-Utility/wiki)
 * [ChangeLog](https://github.com/cTraderGURU/cTrader-GURU-Utility/wiki/ChangeLog)
