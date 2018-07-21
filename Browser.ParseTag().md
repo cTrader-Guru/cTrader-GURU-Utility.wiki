@@ -1,4 +1,4 @@
-Effettua una ricerca in un codice html e ne restituisce i risultati.
+Pensata per effettuare una ricerca in un codice html ma in realtà si può applicare in qualsiasi scenario, tutto dipende dal pattern di ricerca.
 
 <br>
 
