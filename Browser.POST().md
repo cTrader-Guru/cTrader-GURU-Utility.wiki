@@ -11,7 +11,7 @@ Richiesta POST per pagine web, restituisce il source e tiene conto dei redirect 
 |--|--|--|--|
 | *string*|**url**|la pagina da richiedere|*
 | *NameValueCollection*|**data**|parametri POST|*
-| *bool*|**nocache**|richiede ogni volta una pagina nuova|# true
+| *bool*|**nocache**|richiede ogni volta una pagina nuova|# false
 | *string*|**useragent**|user-agent personalizzato|# cTrader GURU
 
 <br>
