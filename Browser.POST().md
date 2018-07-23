@@ -47,4 +47,4 @@ namespace cAlgo.Robots
 ```
 <br>
 
-Molto utili per leggere informazioni inerenti le news o altri dati finanziari.
+Molto utile per leggere informazioni inerenti le news o altri dati finanziari.
