@@ -10,5 +10,5 @@
 **cTrader_GURU.Web**
 * [Browser.AddGetParamToUrl()](https://github.com/cTraderGURU/cTrader-GURU-Utility/wiki/Browser.AddGetParamToUrl())
 * [Browser.ParseTag()](https://github.com/cTraderGURU/cTrader-GURU-Utility/wiki/Browser.ParseTag())
-* Browser.GET()
+* [Browser.GET()](https://github.com/cTraderGURU/cTrader-GURU-Utility/wiki/Browser.GET())
 * Browser.POST()
