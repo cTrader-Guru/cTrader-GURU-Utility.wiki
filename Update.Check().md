@@ -73,4 +73,3 @@ namespace cAlgo.Robots
 ```
 <br>
 
-Da utilizzare se si vuole informare della presenza di nuovi aggiornamenti a chi utilizza il prodotto.
