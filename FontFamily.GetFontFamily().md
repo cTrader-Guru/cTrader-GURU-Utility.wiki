@@ -1,5 +1,5 @@
 
-Mette a disposizione alcuni fonts in memoria.
+Mette a disposizione alcuni fonts in memoria, devono essere caricati nelle risorse (Resources) del progetto 
 
 <br>
 
