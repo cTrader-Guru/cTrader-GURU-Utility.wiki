@@ -10,7 +10,7 @@ Fornisce metodi e informazioni per il controllo degli aggiornamenti dei prodotti
 |Tipo|Parametro|Descrizione|Default|
 |--|--|--|--|
 | *JsonPostParam*|**request_config**|parametri POST per la richiesta|*
-| *string*|**current_endpoint**|url della pagina API|# https://ctrader.guru/_getinfo_/
+| *string*|**current_endpoint**|L'indirizzo della pagina API per la richiesta|# https://ctrader.guru/_getinfo_/
 
 <br>
 
